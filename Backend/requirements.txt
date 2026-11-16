@@ -1,0 +1,43 @@
+
+# FastAPI backend
+fastapi
+uvicorn[standard]
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# LlamaIndex
+llama-index-core
+llama-index-readers-file
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+
+# Vector database
+chromadb
+
+# LangChain and Gemini
+langchain-core
+langchain-google-genai
+
+# Embeddings
+sentence-transformers
+
+# File processing
+python-multipart
+pypdf
+
+# Testing
+pytest
+httpx
